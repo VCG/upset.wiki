@@ -34,4 +34,6 @@ You can download this file [here](http://vcg.github.io/upset/data/test/test.json
 
 The properties of these attributes are the following:
 * `file`  describes the path to the data file. This path typically should be a globally accessible URL, unless you run upset locally, in which case you can use relative paths. 
- * `name` is a custom name that you can give 
+* `name` is a custom name that you can give to your dataset, as it will appear in UpSet.
+* `header` defines the row in the dataset where your column IDs are stored (the sets and the attributes)
+* `separator` defines which symbols are used to separate the cells in the matrix. Common symbols used are semicolon `;`, colon `,`, and tab `\t`
