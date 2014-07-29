@@ -42,3 +42,34 @@ The properties of these attributes are the following:
 * `sets` defines the sets in the dataset. It is specified in an array to allow multiple ranges of sets within a file. Here only one range of sets is defined, from the `start` index 1 (the second column) to the `end` index 3 (the fourth column).
 
 #### Attributes
+
+UpSet can visualize attributes in addition to sets. Here is an 
+
+```
+Name;ReleaseDate;Action;Adventure;Children;Comedy;Crime;Documentary;Drama;Fantasy;Noir;Horror;Musical;Mystery;Romance;SciFi;Thriller;War;Western;AvgRating;Watches
+Toy Story (1995);1995;0;0;1;1;0;0;0;0;0;0;0;0;0;0;0;0;0;4.15;2077
+Jumanji (1995);1995;0;1;1;0;0;0;0;1;0;0;0;0;0;0;0;0;0;3.2;701
+Grumpier Old Men (1995);1995;0;0;0;1;0;0;0;0;0;0;0;0;1;0;0;0;0;3.02;478
+Waiting to Exhale (1995);1995;0;0;0;1;0;0;1;0;0;0;0;0;0;0;0;0;0;2.73;170
+Father of the Bride Part II (1995);1995;0;0;0;1;0;0;0;0;0;0;0;0;0;0;0;0;0;3.01;296
+```
+
+
+```
+{
+	"file": "https://dl.dropboxusercontent.com/u/36962787/UpSet/movies.csv",
+	"name": "Online Movies Genres ",
+	"header": 0,
+	"separator": ";",
+	"skip": 0,
+	"meta": [
+		{ "type": "id", "index": 0, "name": "Name" },
+		{ "type": "integer", "index": 1, "name": "Release Date" },
+		{ "type": "float", "index": 19, "name": "Average Rating", "min": 1, "max": 5 },
+		{ "type": "integer", "index": 20, "name": "Times Watched" }
+	],
+	"sets": [
+		{ "format": "binary", "start": 2, "end": 18 }
+	]
+}
+```
