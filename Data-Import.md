@@ -40,3 +40,5 @@ The properties of these attributes are the following:
 * `skip` is currently not in use but will provide the ability to skip rows at the beginning of the file.
 * `meta` is an array of metadata that specifies the id column and attribute columns. The above example defines the first column in the file (the column with index 0) to contain the identifiers for the elements. The name of the identifiers is "Name". `meta` is also used for attributes, discussed later.
 * `sets` defines the sets in the dataset. It is specified in an array to allow multiple ranges of sets within a file. Here only one range of sets is defined, from the `start` index 1 (the second column) to the `end` index 3 (the fourth column).
+
+#### Attributes
