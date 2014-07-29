@@ -43,7 +43,7 @@ The properties of these attributes are the following:
 
 #### Attributes
 
-UpSet can visualize attributes in addition to sets. Here is an 
+UpSet can visualize attributes in addition to sets. Here is the [movie dataset](https://dl.dropboxusercontent.com/u/36962787/UpSet/movies.csv) we use for examples with attributes:
 
 ```
 Name;ReleaseDate;Action;Adventure;Children;Comedy;Crime;Documentary;Drama;Fantasy;Noir;Horror;Musical;Mystery;Romance;SciFi;Thriller;War;Western;AvgRating;Watches
@@ -54,6 +54,9 @@ Waiting to Exhale (1995);1995;0;0;0;1;0;0;1;0;0;0;0;0;0;0;0;0;0;2.73;170
 Father of the Bride Part II (1995);1995;0;0;0;1;0;0;0;0;0;0;0;0;0;0;0;0;0;3.01;296
 ```
 
+As you can see, the first column (index 0) contains the name of the movie (the element ID), the second column (index 1) the release year, which is an attribute, columns index 2-18 contain the sets, i.e., the movie genres, while the last two columns again contain attributes. 
+
+Here is the [JSON definition for this file](https://dl.dropboxusercontent.com/u/36962787/UpSet/movies.csv):
 
 ```
 {
