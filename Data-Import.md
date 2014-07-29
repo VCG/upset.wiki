@@ -8,5 +8,25 @@ R1;1;0;0
 R2;0;1;0
 R3;0;0;1
 ```
-You can download this file [here](http://vcg.github.io/upset/data/test/test.csv). 
+You can download this file [here](http://vcg.github.io/upset/data/test/test.csv).
 
+To make upset understand this data format you have to provide a simple [JSON](http://en.wikipedia.org/wiki/JSON) file. The configuration file for the above dataset is as simple as this:
+
+
+```
+{
+	"file": "data/test/test.csv",
+	"name": "Test",
+	"header": 0,
+	"separator": ";",
+	"skip": 0,
+	"meta": [
+		{ "type": "id", "index": 0, "name": "Name" }
+	],
+	"sets": [
+		{ "format": "binary", "start": 1, "end": 3 }
+	]
+}
+```
+
+Here, `file` describes the path to the data file. This path typically should be a globally accessible URL, such as `https://dl.dropboxusercontent.com/u/36962787/UpSet/movies.json`
