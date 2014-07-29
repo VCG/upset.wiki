@@ -15,7 +15,7 @@ To make upset understand this data format you have to provide a simple [JSON](ht
 
 ```
 {
-	"file": "data/test/test.csv",
+	"file": "http://vcg.github.io/upset/data/test/test.csv",
 	"name": "Test",
 	"header": 0,
 	"separator": ";",
@@ -28,5 +28,6 @@ To make upset understand this data format you have to provide a simple [JSON](ht
 	]
 }
 ```
+You can download this file [here](http://vcg.github.io/upset/data/test/test.json).
 
-Here, `file` describes the path to the data file. This path typically should be a globally accessible URL, such as `https://dl.dropboxusercontent.com/u/36962787/UpSet/movies.json`
+In this format, the `file` field describes the path to the data file. This path typically should be a globally accessible URL, such as `https://dl.dropboxusercontent.com/u/36962787/UpSet/movies.json`
