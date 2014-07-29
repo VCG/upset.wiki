@@ -32,4 +32,6 @@ To make upset understand this data format you have to provide a simple [JSON](ht
 ```
 You can download this file [here](http://vcg.github.io/upset/data/test/test.json).
 
-In this format, the `file` field describes the path to the data file. This path typically should be a globally accessible URL, unless you run upset locally, in which case you can use relative paths.
+The properties of these attributes are the following:
+* `file`  describes the path to the data file. This path typically should be a globally accessible URL, unless you run upset locally, in which case you can use relative paths. 
+ * `name` is a custom name that you can give 
