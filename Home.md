@@ -2,7 +2,7 @@ UpSet is a visualization technique for set-based data. Here you find documentati
 
 Please refer to http://vcg.github.io/upset/about for general information and to http://vcg.github.io/upset/ for the visualization technique itself. 
 
-Currently, you can provide data for our public UpSet instance by hosting a dataset and a data description file on a publicly accessible web server or in your `Public` Dropbox folder. If you cannot share your data publicly, you can also deploy UpSet locally.
+Currently, you can provide data for our public UpSet instance by hosting a dataset and a data description file on a publicly accessible web server or in your `Public` Dropbox folder. If you cannot share your data publicly, you can also [deploy UpSet locally](https://github.com/VCG/upset#local-deployment).
 
 # Data Format
 
