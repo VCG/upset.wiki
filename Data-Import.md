@@ -76,3 +76,5 @@ Here is the [JSON definition for this file](https://dl.dropboxusercontent.com/u/
 	]
 }
 ```
+
+It is very similar to the definition we used before, with the exception of additional attributes in the `meta` tag. Here we see three attribute definitions for `Release Date` as an `integer` attribute, `Average Rating` as a `float`, (a real number), attribute and `Times Watched` also as an `integer` attribute. In addition, UpSet can also handle text, defined as `string` type. 
