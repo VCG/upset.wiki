@@ -4,11 +4,11 @@ Please go to the [about page](http://vcg.github.io/upset/about) for general info
 
 # Providing Data
 
-Currently, you can provide data for our public UpSet instance by hosting a dataset and a data description file on a publicly accessible web server or in your `Public` Dropbox folder. If you cannot share your data publicly, you can also [deploy UpSet locally](https://github.com/VCG/upset#local-deployment).
+In addition to using UpSet with the demo datasets, you can also provide your own data files. Currently, you can provide data for our public UpSet instance by hosting a dataset and a data description file on a publicly accessible web server or in your **Public** Dropbox folder. If you cannot share your data publicly, you can also [deploy UpSet locally](https://github.com/VCG/upset#local-deployment).
 
 ## Data Format
 
-UpSet uses a binary encoding for sets. Here is a simple example, with sets A, B and C, and three elements, represented by the rows (R1, R2, R3): 
+UpSet uses a binary encoding for sets. Here is a [simple example](http://vcg.github.io/upset/data/test/test.csv), with sets A, B and C, and three elements, represented in the rows (R1, R2, R3): 
 
 ```
 Row;A;B;C
@@ -16,9 +16,8 @@ R1;1;0;0
 R2;0;1;0
 R3;0;0;1
 ```
-You can download this file [here](http://vcg.github.io/upset/data/test/test.csv).
 
-To make UpSet understand this data format, you have to provide a simple [JSON](http://en.wikipedia.org/wiki/JSON) data description file. The data description file for the above dataset looks like this:
+To make UpSet understand this data format, you have to provide a simple [JSON](http://en.wikipedia.org/wiki/JSON) data description file. The [data description file](http://vcg.github.io/upset/data/test/test.json) for the above dataset looks like this:
 
 ```
 {
@@ -35,9 +34,9 @@ To make UpSet understand this data format, you have to provide a simple [JSON](h
 	]
 }
 ```
-You can download this file [here](http://vcg.github.io/upset/data/test/test.json) and also [look at it in UpSet](http://vcg.github.io/upset/?dataset=10).
+You can also [look at this configuration/dataset combination in UpSet](http://vcg.github.io/upset/?dataset=10).
 
-The meaning of these attributes is as follows:
+The meaning of the attributes in this JSON file is as follows:
 * `file`  describes the path to the data file. This path typically should be a globally accessible URL, unless you run UpSet locally, in which case you can use relative paths. 
 * `name` is a custom name that you can give to your dataset, as it will appear in UpSet.
 * `header` defines the row in the dataset where your column IDs are stored (the sets and the attributes).
