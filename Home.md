@@ -43,7 +43,7 @@ The meaning of the attributes in this JSON file is as follows:
 * `separator` defines which symbols are used to separate the cells in the matrix. Common symbols used are semicolon `;`, colon `,`, and tab `\t`. Here we use `;`.
 * `skip` is *currently not in use* but will provide the ability to skip rows at the beginning of the file, to exclude, for example, comments.
 * `meta` is an array of metadata that specifies the id column and attribute columns. The above example defines the first column in the file (the column with index 0) to contain the identifiers for the elements. The name of the identifiers is "Name". `meta` is also used for attributes, which we will discussed later. Notice that *identifiers have to be unique*.
-* `sets` defines the sets in the dataset. They are specified in an array to allow multiple ranges of sets within a file. Here only one range of sets is defined, from the `start` index 1 (the second column) to the `end` index 3 (the fourth column). **UpSet currently only supports `binary` `format`, other formats will be added in the future.** 
+* `sets` defines the sets in the dataset. They are specified in an array to allow multiple ranges of sets within a file. Here only one range of sets is defined, from the `start` index 1 (the second column) to the `end` index 3 (the fourth column). *UpSet currently only supports* `binary` `format`, *other formats will be added in the future.* 
 
 ### Attributes
 
