@@ -30,7 +30,7 @@ To make upset understand this data format you have to provide a simple [JSON](ht
 	]
 }
 ```
-You can download this file [here](http://vcg.github.io/upset/data/test/test.json).
+You can download this file [here](http://vcg.github.io/upset/data/test/test.json) and also [look at it in UpSet](http://vcg.github.io/upset/?dataset=10).
 
 The properties of these attributes are the following:
 * `file`  describes the path to the data file. This path typically should be a globally accessible URL, unless you run upset locally, in which case you can use relative paths. 
@@ -43,7 +43,7 @@ The properties of these attributes are the following:
 
 #### Attributes
 
-UpSet can visualize attributes in addition to sets. Here is the [movie dataset](https://dl.dropboxusercontent.com/u/36962787/UpSet/movies.csv) we use for examples with attributes:
+UpSet can visualize attributes in addition to sets. Here is the [movie dataset](https://dl.dropboxusercontent.com/u/36962787/UpSet/movies.csv) we use [for examples with attributes](http://vcg.github.io/upset/?dataset=2):
 
 ```
 Name;ReleaseDate;Action;Adventure;Children;Comedy;Crime;Documentary;Drama;Fantasy;Noir;Horror;Musical;Mystery;Romance;SciFi;Thriller;War;Western;AvgRating;Watches
@@ -78,3 +78,7 @@ Here is the [JSON definition for this file](https://dl.dropboxusercontent.com/u/
 ```
 
 It is very similar to the definition we used before, with the exception of additional attributes in the `meta` tag. Here we see three attribute definitions for `Release Date` as an `integer` attribute, `Average Rating` as a `float`, (a real number), attribute and `Times Watched` also as an `integer` attribute. In addition, UpSet can also handle text, defined as `string` type. 
+
+## Data Import
+
+Once you've brought your data into the right format and have written the JSON file
