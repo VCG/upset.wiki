@@ -58,7 +58,7 @@ Waiting to Exhale (1995);1995;0;0;0;1;0;0;1;0;0;0;0;0;0;0;0;0;0;2.73;170
 Father of the Bride Part II (1995);1995;0;0;0;1;0;0;0;0;0;0;0;0;0;0;0;0;0;3.01;296
 ```
 
-As you can see, the first column (index 0) contains the name of the movie (the element id), the second column (index 1) the release year, which is an attribute, columns index 2-18 contain the sets, i.e., the movie genres, while the last two columns contain additional attributes. 
+As you can see, the first column (index 0) contains the name of the movie (the element ID), the second column (index 1) the release year, which is an attribute, columns of index 2-18 contain the sets, i.e., the movie genres, while the last two columns contain additional attributes. 
 
 Here is the [data description file](https://dl.dropboxusercontent.com/u/36962787/UpSet/movies.json) for this data set:
 
@@ -81,14 +81,14 @@ Here is the [data description file](https://dl.dropboxusercontent.com/u/36962787
 }
 ```
 
-It is very similar to the definition we used before, with the exception of additional attributes in the `meta` tag. Here we see three attribute definitions for `Release Date` as an `integer` attribute, `Average Rating` as a `float`, (a real number), attribute and `Times Watched`, which is also as an `integer` attribute. In addition, UpSet can also handle text, defined as `string` type. 
+It is very similar to the definition we used before, with the exception of additional attributes in the `meta` tag. Here we see three attribute definitions; `Release Date` as an `integer` attribute, `Average Rating` as a `float` (a real number) attribute, and `Times Watched`, also as an `integer` attribute. In addition, UpSet can  handle text, defined as `string` type. 
 
 ## Data Import
 
-Once you've wrangled your data into the right format and have written the data description file, you must put it on a publicly accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), but an option that we found to work reliably, is to use the `Public` folder in your Dropbox (note that public links out of other Dropbox folders do not work).
+Once you've wrangled your data into the right format and have written the data description file, you must put it on a publicly accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), but an **option that we found to work reliably, is to use the `Public` folder in your Dropbox** (note that public links out of other Dropbox folders do not work).
 
-To make this work, move both your JSON data description file and your CSV dataset file to your `Public` Dropbox folder. **Now put the public link to your CSV file into your JSON file**. You can obtain the public link by right-clicking on the file in your `Public` Dropbox folder and choosing "Get public link" in the Dropbox web interface or Mac OS X Dropbox integration client.
+To make this work, move both your JSON data description file and your CSV dataset file to your `Public` Dropbox folder. **Now, put the public link to your CSV file into your JSON file**. You can obtain the public link by right-clicking on the file in your *Public* Dropbox folder and choosing *Get public link* in the Dropbox web interface or in your local dropbox client.
 
-Next, open UpSet and click on `Load Data` in the upper right corner. **You will see a text field where you can paste the link to your JSON data description file.** The field is already pre-filled with the movie example above.
+Next, open UpSet and click on `Load Data` in the upper right corner. **You will see a text field where you can paste the link to your JSON data description file.** The field is already pre-filled with the movie example from above so you can test it.
 
 Once you hit submit you will see your dataset appear in UpSet! Congratulations!
