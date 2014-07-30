@@ -38,8 +38,8 @@ You can also [look at this configuration/dataset combination in UpSet](http://vc
 
 The meaning of the attributes in this JSON file is as follows:
 * `file`  describes the path to the data file. This path typically should be a globally accessible URL, unless you run UpSet locally, in which case you can use relative paths. 
-* `name` is a custom name that you can give to your dataset, as it will appear in UpSet.
-* `header` defines the row in the dataset where your column IDs are stored (the sets and the attributes).
+* `name` is a custom name that you can give to your dataset. The name will then be shown in UpSet.
+* `header` defines the row in the dataset where your column IDs are stored (the sets and the attributes). **Notice that both columns and rows are addressed using indices starting at 0!**
 * `separator` defines which symbols are used to separate the cells in the matrix. Common symbols used are semicolon `;`, colon `,`, and tab `\t`.
 * `skip` is _currently not in use_ but will provide the ability to skip rows at the beginning of the file, e.g., comments.
 * `meta` is an array of metadata that specifies the id column and attribute columns. The above example defines the first column in the file (the column with index 0) to contain the identifiers for the elements. The name of the identifiers is "Name". `meta` is also used for attributes, discussed later. _Identifiers have to be unique._
