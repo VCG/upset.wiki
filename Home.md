@@ -1,10 +1,12 @@
-UpSet is a visualization technique for set-based data. Here you find documentation for developers or advanced users. 
+UpSet is a visualization technique for set-based data. On this page you can find the documentation of UpSet for users. Currently this covers only the custom data import, but more will follow in the future. 
 
-Please refer to http://vcg.github.io/upset/about for general information and to http://vcg.github.io/upset/ for the visualization technique itself. 
+Please go to the [about page](http://vcg.github.io/upset/about) for general information and look at [the live version of the visualization technique itself](http://vcg.github.io/upset/). 
+
+# Providing Data
 
 Currently, you can provide data for our public UpSet instance by hosting a dataset and a data description file on a publicly accessible web server or in your `Public` Dropbox folder. If you cannot share your data publicly, you can also [deploy UpSet locally](https://github.com/VCG/upset#local-deployment).
 
-# Data Format
+## Data Format
 
 UpSet uses a binary encoding for sets. Here is a simple example, with sets A, B and C, and three elements, represented by the rows (R1, R2, R3): 
 
@@ -44,7 +46,7 @@ The meaning of these attributes is as follows:
 * `meta` is an array of metadata that specifies the id column and attribute columns. The above example defines the first column in the file (the column with index 0) to contain the identifiers for the elements. The name of the identifiers is "Name". `meta` is also used for attributes, discussed later. _Identifiers have to be unique._
 * `sets` defines the sets in the dataset. They are specified in an array to allow multiple ranges of sets within a file. Here only one range of sets is defined, from the `start` index 1 (the second column) to the `end` index 3 (the fourth column).
 
-#### Attributes
+### Attributes
 
 A key feature of UpSet is the visualization of attributes associated with elements contained in sets and their intersections. Here is the [movie dataset](https://dl.dropboxusercontent.com/u/36962787/UpSet/movies.csv) that we use to [demonstrate the visualization of attributes](http://vcg.github.io/upset/?dataset=2):
 
@@ -82,7 +84,7 @@ Here is the [data description file](https://dl.dropboxusercontent.com/u/36962787
 
 It is very similar to the definition we used before, with the exception of additional attributes in the `meta` tag. Here we see three attribute definitions for `Release Date` as an `integer` attribute, `Average Rating` as a `float`, (a real number), attribute and `Times Watched`, which is also as an `integer` attribute. In addition, UpSet can also handle text, defined as `string` type. 
 
-# Data Import
+## Data Import
 
 Once you've wrangled your data into the right format and have written the data description file, you must put it on a publicly accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), but an option that we found to work reliably, is to use the `Public` folder in your Dropbox (note that public links out of other Dropbox folders do not work).
 
