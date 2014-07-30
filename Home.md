@@ -83,6 +83,12 @@ Here is the [JSON definition for this file](https://dl.dropboxusercontent.com/u/
 
 It is very similar to the definition we used before, with the exception of additional attributes in the `meta` tag. Here we see three attribute definitions for `Release Date` as an `integer` attribute, `Average Rating` as a `float`, (a real number), attribute and `Times Watched` also as an `integer` attribute. In addition, UpSet can also handle text, defined as `string` type. 
 
-## Data Import
+# Data Import
 
-Once you've brought your data into the right format and have written the JSON file
+Once you've brought your data into the right format and have written the JSON file you must put it on a globally accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), but an option that will definitely work is to use the public folder on your Dropbox (note that public links out of other Dropbox folders don't work).
+
+To make this work, simply move both, your JSON and your CSV file to your `Public` Dropbox folder. **Now put the public link to your CSV file into your JSON file**. You can option the public link by right-clicking on any file and choosing "Get public link" in the Dropbox web interface. 
+
+Next, open UpSet and click on `Load Data` in the upper right corner. **You will see a text field where you must past the link to your JSON file.** The filed is already pre-filled with the movie example above.
+
+Once you hit submit you will see your dataset appear in UpSet! Congratulations!
