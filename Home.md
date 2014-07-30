@@ -4,7 +4,7 @@ Please refer to http://vcg.github.io/upset/about for general information and to 
 
 You can currently provide data to UpSet through a publicly available dataset and a simple description file, which also must be publicly available. 
 
-### Data Format
+# Data Format
 
 UpSet uses a binary encoding for the sets. Here is a simple example, with Sets A, B and C, and three elements in the rows (R1, R2, R3): 
 
