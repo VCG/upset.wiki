@@ -83,6 +83,33 @@ Here is the [data description file](https://dl.dropboxusercontent.com/u/36962787
 
 It is very similar to the definition we used before, with the exception of additional attributes in the `meta` tag. Here we see three attribute definitions; `Release Date` as an `integer` attribute, `Average Rating` as a `float` (a real number) attribute, and `Times Watched`, also as an `integer` attribute. In addition, UpSet can  handle text, defined as `string` type. 
 
+### Meta Information
+
+You can also add meta information to your dataset that is then displayed in UpSet. Here is [an example](http://vcg.github.io/upset/data/movies/movies.json) of how the previous dataset is extended with some meta information:
+```
+{
+	"file": "data/movies/movies.csv",
+	"name": "Movies Genres",
+	"header": 0,
+	"separator": ";",
+	"skip": 0,
+	"meta": [
+		{ "type": "id", "index": 0, "name": "Name" },
+		{ "type": "integer", "index": 1, "name": "Release Date" },
+		{ "type": "float", "index": 19, "name": "Average Rating", "min": 1, "max": 5 },
+		{ "type": "integer", "index": 20, "name": "Times Watched" }
+	],
+	"sets": [
+		{ "format": "binary", "start": 2, "end": 18 }
+	],
+    "author": "grouplens",
+    "description": "MovieLens ratings dataset, curated and filtered by Alsallakh.",
+    "source": "http://grouplens.org/datasets/movielens/"
+}
+```
+Notice the last three lines that provide information about the `author` of the dataset, a brief `description` and a `source`, which can be a link or a reference, etc. 
+
+
 ## Data Import
 
 Once you've wrangled your data into the right format and have written the data description file, you must put it on a publicly accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), but an **option that we found to work reliably, is to use the `Public` folder in your Dropbox** (note that public links out of other Dropbox folders do not work).
