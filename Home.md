@@ -112,14 +112,7 @@ Notice the last three lines that provide information about the `author` of the d
 
 ## Data Import
 
-Once you've wrangled your data into the right format and have written the data description file, you must put it on a publicly accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS). There are two options that work reliably, one using Dropbox public folders, the other using Google drive.
-
-### Dropbox Public Folders
-You can host your data through the `Public` folder in your Dropbox**.  Note that public links out of other Dropbox folders do not work and that Dropbox accounts created after 2012 [do not have a public folder](https://www.dropbox.com/help/16) unless you have a pro or business account, in which case you can [turn it on by clicking here](https://www.dropbox.com/enable_public_folder).
-
-To make this work, move both your JSON data description file and your CSV dataset file to your `Public` Dropbox folder. **Now, put the public link to your CSV file into your JSON file**. You can obtain the public link by right-clicking on the file in your *Public* Dropbox folder and choosing *Get public link* in the Dropbox web interface or in your local dropbox client.
-
-Next, open UpSet and click on `Load Data` in the upper right corner. **You will see a text field where you can paste the link to your JSON data description file.** The field is already pre-filled with the movie example from above so you can test it.
+Once you've wrangled your data into the right format and have written the data description file, you must put it on a publicly accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS). There are two options that work reliably, one using Dropbox public folders, the other using Google Drive.
 
 ### Google Drive Hosting
 You can host your files through Google Drive using [google drive hosting](http://www.onixnet.com/index.php?option=com_k2&view=item&id=54:publish-a-web-site-from-google-drive). To enable hosting you must go through the following steps:
@@ -140,11 +133,18 @@ For this example this would be:
 https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0
 ```
 
-Once you  have done so you can [go to the folder](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0) where you will see your files. Now click on the JSON file. You can then copy the link from your browser into the UpSet loading field. Remeber to update the path to yor CSV file. 
+Once you  have done so you can [go to the folder](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0) where you will see your files. Now click on the JSON file. You can then copy the link from your browser into the UpSet [data loading field](#. Remember to update the path to yor CSV file. 
 
 You can go ahead and try this with this JSON file: [https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0/movies.json](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0/movies.json)
 
- 
+### Dropbox Public Folders
+You can host your data through the `Public` folder in your Dropbox.  Note that public links out of other Dropbox folders do not work and that Dropbox accounts created after 2012 [do not have a public folder](https://www.dropbox.com/help/16) unless you have a pro or business account, in which case you can [turn it on by clicking here](https://www.dropbox.com/enable_public_folder).
+
+To make this work, move both your JSON data description file and your CSV dataset file to your `Public` Dropbox folder. **Now, put the public link to your CSV file into your JSON file**. You can obtain the public link by right-clicking on the file in your *Public* Dropbox folder and choosing *Get public link* in the Dropbox web interface or in your local dropbox client.
+
+### Finishing the Loading
+
+Once you have a public link to your data, open UpSet and click on `Load Data` in the upper right corner. **You will see a text field where you can paste the link to your JSON data description file.** The field is already pre-filled with the movie example from above so you can test it. 
 
 
 Once you hit submit you will see your dataset appear in UpSet! Congratulations!
