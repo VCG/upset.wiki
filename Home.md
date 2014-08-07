@@ -127,7 +127,9 @@ You can host your files through Google Drive using google drive hosting. To enab
 1. Create a folder where you will put your data in google drive
 2. Make the folder *public on the web* (sharing with *anyone with the link* does **not** work.
 3. The public link to your folder will look like this: 
-``` https://drive.google.com/folderview?id=0B2Pu4bcI9HyOYlp5NHJ2eldsZE0&usp=sharing```
+``` 
+https://drive.google.com/folderview?id=0B2Pu4bcI9HyOYlp5NHJ2eldsZE0&usp=sharing
+```
 Copy the ID of the folder, the part after `id=` and before `&usp` - `0B2Pu4bcI9HyOYlp5NHJ2eldsZE0` in this case.
 
 Once you hit submit you will see your dataset appear in UpSet! Congratulations!
