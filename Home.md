@@ -122,7 +122,7 @@ To make this work, move both your JSON data description file and your CSV datase
 Next, open UpSet and click on `Load Data` in the upper right corner. **You will see a text field where you can paste the link to your JSON data description file.** The field is already pre-filled with the movie example from above so you can test it.
 
 ### Google Drive Hosting
-You can host your files through Google Drive using google drive hosting. To enable hosting you must go through the following steps:
+You can host your files through Google Drive using [google drive hosting](http://www.onixnet.com/index.php?option=com_k2&view=item&id=54:publish-a-web-site-from-google-drive). To enable hosting you must go through the following steps:
 
 1. Create a folder where you will put your data in google drive
 2. Make the folder *public on the web* (sharing with *anyone with the link* does **not** work.
@@ -135,9 +135,16 @@ Copy the ID of the folder, the part after `id=` and before `&usp` - `0B2Pu4bcI9H
 ```
 https://googledrive.com/host/{folderId}
 ```
-For this example: 
+For this example this would be: 
 ```
 https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0
 ```
+
+Once you  have done so you can [go to the folder](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0) where you will see your files. Now click on the JSON file. You can then copy the link from your browser into the UpSet loading field. Remeber to update the path to yor CSV file. 
+
+You can go ahead and try this with this JSON file: [https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0/movies.json](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0/movies.json)
+
+ 
+
 
 Once you hit submit you will see your dataset appear in UpSet! Congratulations!
