@@ -120,19 +120,18 @@ You can host your files through Google Drive using [Google Drive Hosting](http:/
 1. Create a folder where you will put your data in Google Drive
 2. Make the folder *public on the web* (sharing with *anyone with the link* does **not** work.
 3. The public link to your folder will look like this: 
-``` 
-https://drive.google.com/folderview?id=0B2Pu4bcI9HyOYlp5NHJ2eldsZE0&usp=sharing
-```
-Copy the ID of the folder, the part after `id=` and before `&usp` - `0B2Pu4bcI9HyOYlp5NHJ2eldsZE0` in this case.
-
+  ``` 
+  https://drive.google.com/folderview?id=0B2Pu4bcI9HyOYlp5NHJ2eldsZE0&usp=sharing
+  ```
+  Copy the ID of the folder, the part after `id=` and before `&usp` - `0B2Pu4bcI9HyOYlp5NHJ2eldsZE0` in this case.
 4. Add your id to this link:
-```
-https://googledrive.com/host/{folderId}
-```
-For this example this would be: 
-```
-https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0
-```
+  ```
+  https://googledrive.com/host/{folderId}
+  ```
+  For this example this would be: 
+  ```
+  https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0
+  ```
 
 Once you  have done so you can [go to the folder](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0) where you will see your files. Now click on the JSON file. You can then copy the link from your browser into the UpSet data loading field. Remember to update the path to your CSV file. 
 
