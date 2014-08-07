@@ -115,15 +115,16 @@ Notice the last three lines that provide information about the `author` of the d
 Once you've wrangled your data into the right format and have written the data description file, you must put it on a publicly accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS). There are two options that work reliably, one using Dropbox public folders, the other using Google Drive.
 
 ### Google Drive Hosting
-You can host your files through Google Drive using [google drive hosting](http://www.onixnet.com/index.php?option=com_k2&view=item&id=54:publish-a-web-site-from-google-drive). To enable hosting you must go through the following steps:
+You can host your files through Google Drive using [Google Drive Hosting](http://www.onixnet.com/index.php?option=com_k2&view=item&id=54:publish-a-web-site-from-google-drive). To enable hosting you must go through the following steps:
 
-1. Create a folder where you will put your data in google drive
+1. Create a folder where you will put your data in Google Drive
 2. Make the folder *public on the web* (sharing with *anyone with the link* does **not** work.
 3. The public link to your folder will look like this: 
 ``` 
 https://drive.google.com/folderview?id=0B2Pu4bcI9HyOYlp5NHJ2eldsZE0&usp=sharing
 ```
 Copy the ID of the folder, the part after `id=` and before `&usp` - `0B2Pu4bcI9HyOYlp5NHJ2eldsZE0` in this case.
+
 4. Add your id to this link:
 ```
 https://googledrive.com/host/{folderId}
@@ -133,7 +134,7 @@ For this example this would be:
 https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0
 ```
 
-Once you  have done so you can [go to the folder](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0) where you will see your files. Now click on the JSON file. You can then copy the link from your browser into the UpSet data loading field. Remember to update the path to yor CSV file. 
+Once you  have done so you can [go to the folder](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0) where you will see your files. Now click on the JSON file. You can then copy the link from your browser into the UpSet data loading field. Remember to update the path to your CSV file. 
 
 You can go ahead and try this with this JSON file: [https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0/movies.json](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0/movies.json)
 
