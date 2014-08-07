@@ -133,7 +133,7 @@ For this example this would be:
 https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0
 ```
 
-Once you  have done so you can [go to the folder](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0) where you will see your files. Now click on the JSON file. You can then copy the link from your browser into the UpSet [data loading field](#. Remember to update the path to yor CSV file. 
+Once you  have done so you can [go to the folder](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0) where you will see your files. Now click on the JSON file. You can then copy the link from your browser into the UpSet [data loading field](#finishing-the-loading). Remember to update the path to yor CSV file. 
 
 You can go ahead and try this with this JSON file: [https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0/movies.json](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0/movies.json)
 
