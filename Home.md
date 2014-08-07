@@ -112,7 +112,10 @@ Notice the last three lines that provide information about the `author` of the d
 
 ## Data Import
 
-Once you've wrangled your data into the right format and have written the data description file, you must put it on a publicly accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS), but an **option that we found to work reliably, is to use the `Public` folder in your Dropbox** (note that public links out of other Dropbox folders do not work).
+Once you've wrangled your data into the right format and have written the data description file, you must put it on a publicly accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS). There are two options that work reliably, one using Dropbox public folders, the other using Google drive.
+
+### Dropbox Public Folders
+You can host your data through the `Public` folder in your Dropbox**.  Note that public links out of other Dropbox folders do not work and that Dropbox accounts created after 2012 [do not have a public folder](https://www.dropbox.com/help/16) unless you have a pro or business account, in which case you can [turn it on by clicking here](https://www.dropbox.com/enable_public_folder).
 
 To make this work, move both your JSON data description file and your CSV dataset file to your `Public` Dropbox folder. **Now, put the public link to your CSV file into your JSON file**. You can obtain the public link by right-clicking on the file in your *Public* Dropbox folder and choosing *Get public link* in the Dropbox web interface or in your local dropbox client.
 
