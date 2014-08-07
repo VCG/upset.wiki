@@ -131,5 +131,13 @@ You can host your files through Google Drive using google drive hosting. To enab
 https://drive.google.com/folderview?id=0B2Pu4bcI9HyOYlp5NHJ2eldsZE0&usp=sharing
 ```
 Copy the ID of the folder, the part after `id=` and before `&usp` - `0B2Pu4bcI9HyOYlp5NHJ2eldsZE0` in this case.
+4. Add your id to this link:
+```
+https://googledrive.com/host/{folderId}
+```
+For this example: 
+```
+https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0
+```
 
 Once you hit submit you will see your dataset appear in UpSet! Congratulations!
