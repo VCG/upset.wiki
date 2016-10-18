@@ -115,27 +115,21 @@ Notice the last three lines that provide information about the `author` of the d
 Once you've wrangled your data into the right format and have written the data description file, you must put it on a publicly accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS). There are two options that work reliably, one using Dropbox public folders, the other using Google Drive.
 
 ### GitHub Data Hosting
-You can host your files through Github. Put the JSON file and the data file in a public github repository, and use the "raw" links 
+You can host your files through Github. 
 
-1. Create a folder where you will put your data in Google Drive
-2. Make the folder *public on the web* (sharing with *anyone with the link* does **not** work.
-3. The public link to your folder will look like this: 
-  ``` 
-  https://drive.google.com/folderview?id=0B2Pu4bcI9HyOYlp5NHJ2eldsZE0&usp=sharing
-  ```
-  Copy the ID of the folder, the part after `id=` and before `&usp` - `0B2Pu4bcI9HyOYlp5NHJ2eldsZE0` in this case.
-4. Add your id to this link:
-  ```
-  https://googledrive.com/host/{folderId}
-  ```
-  For this example this would be: 
-  ```
-  https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0
-  ```
+1. Put the JSON file and the data file in a public github repository, and use the "raw" links, that you can reveal by clicking this button:
+![raw button](raw.png)
+2. Find the proper URL for your data file and put it in the "file" field in the JSON. A raw data link will look like this: 
+```
+https://raw.githubusercontent.com/alexsb/upset-data/master/movies.csv
+```
+The corresponding [JSON content](https://raw.githubusercontent.com/alexsb/upset-data/master/movies.json) must also be accessible via a raw link:
+```
+https://raw.githubusercontent.com/alexsb/upset-data/master/movies.json
+```
+3. You can then copy the link to the JSON file from your browser into the UpSet data loading field. 
 
-Once you  have done so you can [go to the folder](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0) where you will see your files. Now click on the JSON file. You can then copy the link from your browser into the UpSet data loading field. Remember to update the path to your CSV file. 
-
-You can go ahead and try this with this JSON file: [https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0/movies.json](https://googledrive.com/host/0B2Pu4bcI9HyOYlp5NHJ2eldsZE0/movies.json)
+You can go ahead and try this with this JSON file: [https://raw.githubusercontent.com/alexsb/upset-data/master/movies.json](https://raw.githubusercontent.com/alexsb/upset-data/master/movies.json)
 
 ### Dropbox Public Folders
 You can host your data through the `Public` folder in your Dropbox.  Note that public links out of other Dropbox folders do not work and that Dropbox accounts created after 2012 [do not have a public folder](https://www.dropbox.com/help/16) unless you have a pro or business account, in which case you can [turn it on by clicking here](https://www.dropbox.com/enable_public_folder).
