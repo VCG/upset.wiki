@@ -118,7 +118,7 @@ Once you've wrangled your data into the right format and have written the data d
 You can host your files through Github. 
 
 1. Put the JSON file and the data file in a public github repository, and use the "raw" links, that you can reveal by clicking this button:
-![raw button](raw.png)
+[[raw.png]]
 2. Find the proper URL for your data file and put it in the "file" field in the JSON. A raw data link will look like this: 
 ```
 https://raw.githubusercontent.com/alexsb/upset-data/master/movies.csv
