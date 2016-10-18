@@ -114,8 +114,8 @@ Notice the last three lines that provide information about the `author` of the d
 
 Once you've wrangled your data into the right format and have written the data description file, you must put it on a publicly accessible web server. Unfortunately, not every web server will work [due to security and configuration reasons](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS). There are two options that work reliably, one using Dropbox public folders, the other using Google Drive.
 
-### Google Drive Hosting
-You can host your files through Google Drive using [Google Drive Hosting](http://www.onixnet.com/index.php?option=com_k2&view=item&id=54:publish-a-web-site-from-google-drive). To enable hosting you must go through the following steps:
+### GitHub Data Hosting
+You can host your files through Github. Put the JSON file and the data file in a public github repository, and use the "raw" links 
 
 1. Create a folder where you will put your data in Google Drive
 2. Make the folder *public on the web* (sharing with *anyone with the link* does **not** work.
