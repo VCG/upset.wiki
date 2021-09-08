@@ -1,5 +1,5 @@
 {
-	"file": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT00ZaWpKryZpsv4CIPiRItewMHWbsV2cRumdTivVB8iWLzTysrjdH0Dou420dyhRnosRb5Y97OvqKc/pubhtml",
+	"file": "VgatProjInjSiteData_Footer",
 	"name": "UpSetTry1_InhibProjs",
 	"header": 0,
 	"separator": ",",
